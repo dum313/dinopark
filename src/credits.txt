@@ -1,0 +1,60 @@
+Tyrannosaurus rex 3D model by AnimalAnimator.com (https://animalanimator.com), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Модель и анимация © Animal Animator. В игре используются спокойные циклы ожидания и ходьбы с дополнительными движениями головы и челюсти.
+https://animalanimator.com/free-3d-animated-t-rex-reference/
+
+Triceratops, Stegosaurus, Brachiosaurus, Ankylosaurus, Parasaurolophus, Spinosaurus, Velociraptor, Diplodocus, Pachycephalosaurus — Mint, CC0. Добавлены скелеты, анимация, движения глаз и поправки к пропорциям.
+https://mint.gg/free-3d-models/style/realistic/dinosaurs
+
+Mint models were adapted for the game with custom skeletons, animation, facial geometry, eyes and retouching of posture.
+https://mint.gg/free-3d-models/spinosaurus
+https://mint.gg/free-3d-models/feathered-velociraptor
+https://mint.gg/free-3d-models/diplodocus
+https://mint.gg/free-3d-models/pachycephalosaurus
+
+Научные сведения для родителей / Learn more
+https://www.nhm.ac.uk/discover/dino-directory/spinosaurus.html
+https://museum.wa.gov.au/explore/dinosaur-discovery/fight-death/
+https://www.nhm.ac.uk/discover/dino-directory/Diplodocus.html
+https://www.nhm.ac.uk/discover/dino-directory/pachycephalosaurus
+https://www.nhm.ac.uk/discover/dino-directory/Tyrannosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/triceratops.html
+https://www.nhm.ac.uk/discover/dino-directory/Stegosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/Brachiosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/Ankylosaurus.html
+https://www.nhm.ac.uk/discover/dino-directory/parasaurolophus.html
+https://www.darwinmuseum.ru/subprojects/exposition/?hall=7&id=101005&showcase=15&zone=1
+
+Динозавры — учебные реконструкции. Изображения для выбора сняты с игровых моделей. Пейзаж создан в ImageGen. Русский голос — Silero TTS, Xenia. Звук шагов объединяет записи и синтез шума земли. Голоса динозавров созданы из звуков животных и свободных эффектов. Точное звучание неизвестно.
+https://www.amnh.org/explore/ology/paleontology/ask-a-scientist-about-t-rex
+https://www.sandia.gov/labnews/1997/12/19/dinosaur-story/
+
+Русская озвучка / Russian narration
+Silero Models, v5_6_ru, Xenia. Локальный синтез, обработка уровня. Generated locally and normalized. The Russian narration is shared for noncommercial use under CC BY-NC-SA 4.0.
+https://github.com/snakers4/silero-models
+https://github.com/snakers4/silero-models/blob/master/LICENSE
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Английская озвучка / English narration
+Piper en_US-ljspeech-high, based on the public-domain LJ Speech dataset by Keith Ito and Linda Johnson.
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ljspeech/high
+https://keithito.com/LJ-Speech-Dataset/
+Landscapes and island illustration generated with OpenAI ImageGen.
+
+Звуки и слои под CC0 / CC0 effects
+CaveboyTup — T-rex Calls, https://opengameart.org/content/t-rex-calls
+trazzz123 — Deep Monster Roar, https://opengameart.org/content/cc0-deep-monster-roar
+Yoyamen1212 — Big Monster Stomp, https://freesound.org/people/Yoyamen1212/sounds/812538/
+Alessandrobraz — Dino Growl, https://freesound.org/people/Alessandrobraz/sounds/727775/
+HelenKiller666 — Monster Roar, https://freesound.org/people/HelenKiller666/sounds/540500/
+தகவலுழவன் — Elephant voice, https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Полевые записи из общественного достояния / Public domain wildlife recordings
+U.S. Fish and Wildlife Service — американский аллигатор и вапити
+https://commons.wikimedia.org/wiki/File:27alligator2bellow.ogg
+https://commons.wikimedia.org/wiki/File:Alligatorbellow1.ogg
+https://commons.wikimedia.org/wiki/File:Elkbellow.ogg
+National Park Service — бизон
+https://commons.wikimedia.org/wiki/File:Bison.ogg
+தகவலுழவன் — лев
+https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg

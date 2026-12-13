@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#204734">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src data: blob:; media-src data: blob:; font-src data:; worker-src blob:">
+<title>ДиноПарк · Знакомство с динозаврами</title>
+<style>__CSS__</style>
+</head>
+<body>
+<main id="app" data-trip="">
+ <div id="scene"></div><div id="glow"></div>
+ <section id="field">
+  <button id="stage" aria-label="Познакомиться с динозавром"><img id="fallback" alt=""><canvas></canvas></button>
+  <button id="name" aria-label="Повторить рассказ"><span id="title"></span><i data-ico="sound"></i></button>
+  <div id="tools">
+    <button class="round" id="roar" aria-label="Услышать голос динозавра" data-ico="roar"></button>
+    <button class="round" id="food" aria-label="Покормить" data-ico="food"></button>
+    <button class="round" id="walk" aria-label="Посмотреть, как ходит" data-ico="walk"></button>
+    <button class="round" id="fact" aria-label="Рассмотреть поближе" data-ico="fact"></button>
+  </div>
+  <div id="trips">
+    <button id="langShortcut" type="button">EN</button>
+    <button class="round" id="adventure" aria-label="Остров динозавров"></button>
+    <button class="round" id="parade" aria-label="Посмотреть прогулку со звуками"></button>
+  </div>
+  <nav id="shelf" aria-label="Динозавры"></nav>
+  <div id="meal" hidden>
+    <button class="round" id="closeFood" aria-label="Назад" data-ico="back"></button>
+    <div id="treats"></div>
+  </div>
+ </section>
+ <section id="quiz" hidden>
+  <div id="stars"></div>
+  <button id="question"><i data-ico="sound"></i><span></span></button>
+  <div id="options"></div>
+  <div id="surprise" hidden>
+   <div class="hatch"><img id="baby" alt="Малыш"><svg viewBox="0 0 240 260"><defs><radialGradient id="shell" cx="35%" cy="25%" r="80%"><stop stop-color="#fffde0"/><stop offset=".6" stop-color="#ffdf94"/><stop offset="1" stop-color="#cb853e"/></radialGradient></defs><g fill="url(#shell)" stroke="#885422" stroke-width="4" stroke-linejoin="round"><path class="topEgg" d="M21 151C30 82 72 6 120 8S211 79 219 150L187 175 160 139 126 174 94 147 70 181 43 157 21 162Z"/><path d="M21 156L43 149 70 171 94 142 126 169 160 134 187 168 219 144C231 280 10 283 21 156Z"/></g><g fill="#bb793e"><ellipse cx="76" cy="202" rx="11" ry="9"/><circle cx="150" cy="197" r="17"/><circle cx="99" cy="221" r="6"/><circle cx="187" cy="185" r="6"/></g></svg></div>
+   <button id="again" class="round" data-ico="again" aria-label="Сыграть ещё"></button>
+  </div>
+ </section>
+ <section id="atlas" hidden>
+  <button class="tripTitle" id="mapTitle">Остров динозавров</button>
+  <div id="routes"><svg id="pathLine" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true"></svg><div id="pins"></div></div>
+  <button id="treasure" aria-label="Гнездо с яйцом"></button>
+ </section>
+ <section id="hunt" hidden>
+   <button class="round" id="mapBack" aria-label="К карте"></button>
+   <button id="seek" aria-label="Найди на динозавре"><i id="beacon"></i></button>
+   <div id="souvenir" hidden><i></i><span></span></div>
+   <div id="challengeBar"></div>
+ </section>
+ <section id="tickets" hidden>
+   <button class="tripTitle" id="pickTitle">Кто идёт?</button>
+   <div id="reels"></div>
+ </section>
+ <section id="cinema" hidden>
+  <div id="player">
+   <button class="round" id="clipPrev" data-ico="back" aria-label="Предыдущий динозавр"></button>
+   <button class="round" id="transport" aria-label="Остановить показ"></button>
+   <button class="round" id="clipNext" data-ico="next" aria-label="Следующий динозавр"></button>
+  </div>
+  <div id="chapter"></div><div id="elapsed"><i></i></div>
+ </section>
+ <section id="nest" hidden>
+   <button class="tripTitle" id="nestTitle">Сюрприз!</button>
+   <button id="bigEgg" aria-label="Помоги малышу вылупиться"></button>
+   <button id="babyMap" class="round" aria-label="На остров"></button>
+ </section>
+ <header>
+  <button id="logo" aria-label="О ДиноПарке"><span>Дино</span>Парк</button>
+  <div id="menu">
+    <button id="play"><i data-ico="game"></i>Угадай!</button>
+    <button id="byVoice" class="round" data-ico="ear" aria-label="Угадывать по голосу" hidden></button>
+    <button id="home" class="round" data-ico="home" aria-label="На полянку" hidden></button>
+    <button class="round" id="sound" data-ico="sound" aria-label="Выключить звук"></button>
+    <button class="round" id="full" data-ico="full" aria-label="На весь экран" hidden></button>
+  </div>
+ </header>
+ <div id="burst"></div>
+ <div id="info" hidden><article><button id="return" class="round" data-ico="home" aria-label="На полянку"></button>
+ <h2>ДиноПарк</h2>
+ <div id="parentSettings"><button id="language" type="button">English</button><button id="updates" type="button" hidden></button></div>
+ <div id="offlineNote"></div>
+ <p>Коснитесь динозавра или кнопки с рычащей головой, чтобы услышать его голос. Нажмите на имя, чтобы послушать рассказ. Проведите пальцем в сторону, чтобы повернуть 3D-модель.</p>
+ <p>Листок и ножка открывают кормление. Следы включают прогулку. Прислушайтесь к ударам лап. В конце прозвучит короткий рассказ. Лупа приближает интересную деталь. В игре «Угадай!» нужно найти шесть динозавров по подсказкам. Кнопка с ухом включает загадки по голосам из игры. Поверните телефон горизонтально, чтобы рассмотреть их крупнее.</p>
+ <p>Карта с флажком ведёт на остров. Найдите особую примету каждого динозавра и угостите его. Медали хранятся на устройстве. За десять медалей можно открыть яйцо. Зелёная кнопка с треугольником запускает показ шести или десяти динозавров. Если сделать паузу, показ продолжится с начала текущего действия.</p>
+ <p>Виды показаны по одному. Они жили в разных местах и в разное время. Окраска, голоса, движения и окружение — художественная реконструкция. Голоса собраны из записей животных и звуковых эффектов. Как именно звучали эти динозавры, неизвестно. Масштаб меняется.</p>
+ <details><summary>Авторы, источники и лицензии</summary><div>__CREDITS__</div></details>
+ </article></div>
+ <span id="live" aria-live="polite"></span>
+</main>
+<script>__DATA__</script>
+<script>__VIEWER__</script>
+<script>__ICONS__</script>
+<script>__GAME__</script>
+</body></html>
